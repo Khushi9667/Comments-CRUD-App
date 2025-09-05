@@ -1,0 +1,26 @@
+<%- include("partials/header") %>
+
+<div class="page-header">
+  <h1>Comments</h1>
+  <a class="btn btn-primary add-btn" href="/comments/new">Add Comment</a>
+</div>
+
+<div class="comment-feed">
+  <% for (let c of comments) { %>
+    <div class="comment-card">
+      <div class="comment-body">
+        <p class="comment-text">"<%= c.comment %>"</p>
+        <small class="comment-user">— <b><%= c.username %></b></small>
+      </div>
+      <div class="comment-actions">
+        <a href="/comments/<%= c.id %>" class="btn view-btn">View</a>
+        <a href="/comments/<%= c.id %>/edit" class="btn edit-btn">Edit</a>
+        <form action="/comments/<%= c.id %>?_method=DELETE" method="POST" style="display:inline;">
+          <button class="btn delete-btn">Delete</button>
+        </form>
+      </div>
+    </div>
+  <% } %>
+</div>
+
+<%- include("partials/footer") %>

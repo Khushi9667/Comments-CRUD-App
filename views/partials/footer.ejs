@@ -1,0 +1,26 @@
+</main> 
+
+<footer class="footer-dark">
+  <div class="footer-container">
+    <p class="footer-text">&copy; <%= new Date().getFullYear() %>. All rights reserved.</p>
+    <p class="footer-subtext">A mini project built with <span class="footer-heart">❤</span></p>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll(".flash-close").forEach(btn => {
+    btn.addEventListener("click", () => {
+      btn.parentElement.remove();
+    });
+  });
+
+  setTimeout(() => {
+    document.querySelectorAll(".flash").forEach(flash => {
+      flash.style.opacity = "0";
+      flash.style.transition = "opacity 1s";
+      setTimeout(() => flash.remove(), 1000);
+    });
+  }, 5000);
+</script>
+</body>
+</html>

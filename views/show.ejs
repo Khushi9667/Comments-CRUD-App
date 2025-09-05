@@ -1,0 +1,22 @@
+<%- include("partials/header") %>
+
+<h1>Comment Details</h1>
+
+<div class="comment-card-view">
+  <div class="comment-body">
+    <h2><%= comment.comment %></h2>
+    <small>— <b><%= comment.username %></b></small>
+  </div>
+  <div class="comment-actions">
+    <a class="btn edit-btn" href="/comments/<%= comment.id %>/edit">Edit</a>
+    <form method="POST" action="/comments/<%= comment.id %>?_method=DELETE" style="display:inline;">
+      <button class="btn delete-btn">Delete</button>
+    </form>
+  </div>
+</div>
+
+<div class="back-center">
+  <a class="back-btn" href="/comments">Back to All Comments</a>
+</div>
+
+<%- include("partials/footer") %>

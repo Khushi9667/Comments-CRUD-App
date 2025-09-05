@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+<h1>Add Comment</h1>
+
+<form action="/comments" method="POST" class="form-card">
+  <div class="form-group">
+    <label for="username">Username</label>
+    <input type="text" id="username" name="username" placeholder="Enter the username" required>
+  </div>
+
+  <div class="form-group">
+    <label for="comment">Comment</label>
+    <textarea id="comment" name="comment" rows="5" placeholder="Write your comment..." required></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary add-btn">Add</button>
+</form>
+
+<div class="back-center">
+  <a class="back-btn" href="/comments">Back to All Comments</a>
+</div>
+
+<%- include("partials/footer") %>

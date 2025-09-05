@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="/comments">Home</a>
+      <a href="/comments/new">Add New Comment</a>
+    </div>
+  </nav>
+
+  <% if (success.length > 0) { %>
+    <div class="flash flash-success">
+      <span><%= success %></span>
+      <button class="flash-close">&times;</button>
+    </div>
+  <% } %>
+  <% if (error.length > 0) { %>
+    <div class="flash flash-error">
+      <span><%= error %></span>
+      <button class="flash-close">&times;</button>
+    </div>
+  <% } %>
+
+  <main class="main-content">

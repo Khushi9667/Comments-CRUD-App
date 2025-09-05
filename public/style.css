@@ -1,0 +1,265 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  color: #2c3e50;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #34495e;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar {
+  background: #34495e;
+  color: #ecf0f1;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.nav-container {
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-container a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.nav-container a:hover {
+  color: #3eb8d7; 
+}
+
+.flash {
+  position: relative;
+  max-width: 800px;
+  margin: 15px auto;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flash-success { 
+  background: #015422; 
+  color: #fff; 
+}
+
+.flash-error { 
+  background: #e11e09; 
+  color: #fff; 
+}
+
+.flash-close {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+}
+
+.comment-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.comment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 15px 20px;
+  width: 80%;
+  margin: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.comment-card-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 15px 20px;
+  width: 80%;
+  margin: 10px 100px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.comment-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  margin-top: 10px;
+}
+
+.comment-actions .btn {
+  padding: 6px 12px;
+}
+
+.comment-text { 
+  font-size: 1.3rem; 
+  margin-bottom: 8px; 
+  font-style: italic; 
+}
+
+.comment-user { 
+  font-size: 1rem; 
+  color: #51595a; 
+  font-style: oblique;
+}
+
+.comment-body {
+  flex-grow: 1;
+}
+
+.back-center {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.btn .btn-primary, .view-btn, .edit-btn, .delete-btn, .back-btn, .add-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #2980b9;
+}
+
+.view-btn {
+  background: #1abc9c;
+  color: #fff;
+}
+
+.view-btn:hover {
+  background: #16a085;
+}
+
+.edit-btn {
+  background: #f39c12;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background: #e67e22;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+.back-btn { 
+  background: #7f8c8d; 
+  color: #fff; 
+  margin-top: 10px; 
+}
+
+.back-btn:hover { 
+  background: #626e70; 
+}
+
+.form-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group { 
+  display: flex; 
+  flex-direction: column; 
+}
+
+.form-group label { 
+  margin-bottom: 6px; 
+  font-weight: bold; 
+}
+
+.form-group input, .form-group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 80%;
+  padding: 0 20px;
+}
+
+.footer-dark {
+  background: #2c3e50;
+  color: #ecf0f1;
+  text-align: center;
+  padding: 20px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
